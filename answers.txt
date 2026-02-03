@@ -1,1 +1,4 @@
-
+D.  Epic: A big feature/goal that spans multiple stories (weeks/months of work).
+    Story: A user-focused piece of value you can finish in a sprint (with acceptance criteria). 
+    Bug: Something broken or behaving wrong that needs to be fixed (defect from expected behavior).
+    Task: A unit of work that isn’t necessarily user-facing value (setup, refactor, research, admin work).
