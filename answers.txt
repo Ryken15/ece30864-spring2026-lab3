@@ -1,1 +1,7 @@
+A. Agile
+   Pros: adapts to change; frequent feedback/early value
+   Cons: harder to predict timeline/cost; needs lots of coordination
 
+   Non-Agile (Waterfall)
+   Pros: clear upfront plan; good for stable requirements
+   Cons: slow to change; feedback comes late
