@@ -1,1 +1,11 @@
+B. Scrum Master
+   Coaches the team on Scrum and makes sure the process is followed.
+   Removes blockers (anything slowing the team down).
+   Runs/facilitates Scrum events (standup, planning, review, retro).
+   Protects the team from distractions and helps improve how the team works.
 
+   Product Owner
+   Owns the product vision and what to build next.
+   Manages and prioritizes the product backlog.
+   Writes/clarifies requirements (user stories, acceptance criteria).
+   Talks with stakeholders/users and decides what gets shipped (and when).
