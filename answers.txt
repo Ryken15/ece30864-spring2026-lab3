@@ -1,1 +1,11 @@
+C. Sprint Planning
+   Pick the work for the sprint (top backlog items) and define the Sprint Goal.
+   Break work into tasks / clarify requirements + acceptance criteria.
 
+   Daily Scrum (Standup)
+   What you did yesterday, what you’ll do today, and what’s blocking you.
+   Quick coordination on handoffs/priorities (not deep problem-solving).
+
+   Sprint Review
+   Demo completed work and confirm what’s “Done.”
+   Gather stakeholder feedback and update the backlog/next priorities.
